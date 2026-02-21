@@ -1,4 +1,14 @@
-## Hi there 👋
+## Tech tinkerer
+I overengineer for fun and chase the question of how things actually work. Gaming, learning, and occasional bursts of creative chaos keep things interesting.
+
+Often I take things apart to fix them. It starts with good intentions and ends with a room full of parts, a slightly puzzled look, and the universal mechanics tradition of _**"bonus screws"**_ after reassembly.
+
+## Fuel
+_Macchiatos_ for calm focus. _Espresso_ or energy drinks when the mission gets serious. Sometimes both—science has yet to judge me.
+
+## Philosophy
+I argue with my code. The code usually wins, but it always spills secrets. Debugging is da king👑.
+
 
 <!--
 **Ljupce003/Ljupce003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
